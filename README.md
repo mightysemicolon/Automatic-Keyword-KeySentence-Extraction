@@ -62,7 +62,3 @@ jupyter notebook Automatic_KeyWord_and_KeySentence_Extraction.ipynb
 ```
 
 The notebook reads `Beauty and the beast.txt` from the same folder. To analyze another text, replace that file. The NMF rank is the second argument of `get_key_word_sentence_each_step(Tfidf_text, 5)`.
-
-## Background
-
-The method follows the "Automatic Key Word and Key Sentence Extraction" chapter of Lars Eldén, *Matrix Methods in Data Mining and Pattern Recognition* (SIAM). Low-rank factorizations of the term–document matrix expose its main topics, and QR with column pivoting chooses the most representative sentences.
