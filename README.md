@@ -62,3 +62,8 @@ jupyter notebook Automatic_KeyWord_and_KeySentence_Extraction.ipynb
 ```
 
 The notebook reads `Beauty and the beast.txt` from the same folder. To analyze another text, replace that file. The NMF rank is the second argument of `get_key_word_sentence_each_step(Tfidf_text, 5)`.
+
+## Authorship
+
+All code in this repository was written by me, Mahan Keramati, without
+the help of AI tools.
